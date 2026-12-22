@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MirrorMe — Adatkezelési tájékoztató (vázlat)</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; color: #17324D;
+         max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; line-height: 1.6; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2em; }
+  .draft { background: #FFF7E8; color: #5F4A23; border-radius: 10px; padding: 12px 16px;
+           font-size: 0.9rem; margin: 16px 0 32px; }
+  .privacy { background: #EDF6EF; border-radius: 10px; padding: 12px 16px; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #E0E8EE; vertical-align: top; }
+  footer { margin-top: 48px; font-size: 0.85rem; color: #667887; }
+</style>
+</head>
+<body>
+<h1>MirrorMe — Adatkezelési tájékoztató</h1>
+<p class="draft"><strong>Vázlat (draft).</strong> Ez a tájékoztató a MirrorMe alkalmazás
+zárt béta-időszakára vonatkozó munkapéldány; a nyilvános megjelenés előtt jogi
+véglegesítésen esik át. Utolsó frissítés: 2026. december 22.</p>
+
+<p class="privacy"><strong>Röviden:</strong> a kamera csak tükör — felvétel technikailag
+sem készül. Nem elemezzük a gyerekedet, nincs hirdetés, és nincs harmadik feles
+követés. A gyerekről mindössze keresztnév és korosztály tárolódik, és a fiókod
+törlésével minden hozzá tartozó adat véglegesen törlődik.</p>
+
+<h2>1. Az adatkezelő</h2>
+<p>Kiscsatári Bálint (egyéni fejlesztő) — kapcsolat: <a href="mailto:bkiscsatari@gmail.com">bkiscsatari@gmail.com</a>.
+<em>[Jogi véglegesítéskor kiegészítendő a teljes adatkezelői adatokkal.]</em></p>
+
+<h2>2. Milyen adatokat kezelünk?</h2>
+<table>
+<tr><th>Adat</th><th>Cél</th><th>Megjegyzés</th></tr>
+<tr><td>Szülő e-mail címe</td><td>Bejelentkezés (egyszeri kóddal), fiók</td><td>A fiók a szülőé; jelszót nem tárolunk</td></tr>
+<tr><td>Gyerek keresztneve és korosztálya</td><td>Megszólítás az alkalmazásban (köszöntés, heti visszatekintő)</td><td>Ennél több adat a gyerekről nem tárolódik; a gyereknek nincs fiókja</td></tr>
+<tr><td>Közös pillanatok metaadatai</td><td>A haladás megjelenítése (napló, heti visszatekintő)</td><td>Dátum, téma/nap sorszáma, „nehezebb volt” jelzés (igen/nem) — a beszélgetések tartalmából semmi nem kerül rögzítésre</td></tr>
+<tr><td>Beállítások</td><td>Emlékeztető-időpont, választott téma</td><td>—</td></tr>
+<tr><td>Előfizetés státusza</td><td>A fizetős funkciók feloldása</td><td>A fizetést a Google Play kezeli; bankkártya-adatot nem látunk és nem tárolunk</td></tr>
+<tr><td>Használati események</td><td>A termék működésének mérése (pl. hány család használja hetente)</td><td>Álnevesített, gyerek-azonosító nélküli; 90 nap után automatikusan törlődik</td></tr>
+<tr><td>Hibajelentések</td><td>Az alkalmazás hibáinak javítása</td><td>Személyes azonosítók (e-mail, IP) nélkül</td></tr>
+</table>
+
+<h2>3. Amit NEM csinálunk</h2>
+<ul>
+<li>A kamera kizárólag élő tükör-előnézet: <strong>videó- vagy hangfelvétel nem készül és nem kerül feltöltésre</strong> — ez architektúra-szinten sem lehetséges az appban.</li>
+<li>Nem futtatunk semmilyen elemzést a gyereken vagy a beszélgetéseiteken.</li>
+<li>Nincs hirdetés, és nincs harmadik feles hirdetési/követési SDK.</li>
+<li>Adatot nem adunk el és nem osztunk meg harmadik féllel marketingcélra.</li>
+</ul>
+
+<h2>4. Adatfeldolgozók</h2>
+<p>Az adatok tárolásához és a szolgáltatás működtetéséhez az alábbi feldolgozókat
+használjuk: Supabase (adatbázis és bejelentkezés, EU-régió), Resend (bejelentkezési
+kód e-mail kézbesítése), Sentry (hibajelentés, EU-feldolgozás), Google Play és
+RevenueCat (előfizetés-kezelés), Expo (alkalmazás-frissítések kézbesítése).
+<em>[A feldolgozói lista és a jogalapok jogi véglegesítéskor pontosítandók.]</em></p>
+
+<h2>5. Meddig tároljuk az adatokat?</h2>
+<p>A fiókodhoz tartozó adatokat a fiók fennállásáig tároljuk. A használati
+események 90 nap után automatikusan törlődnek. Ha törlöd a fiókodat, ezekről a fiókod
+azonosítója azonnal lekerül.</p>
+
+<h2>6. A jogaid</h2>
+<p>Bármikor kérheted az adataidhoz való hozzáférést, azok helyesbítését vagy
+törlését. A <strong>fiók törlése az alkalmazásból közvetlenül elérhető</strong>
+(Beállítások → Fiók törlése), és véglegesen, visszaállíthatatlanul törli a
+profilodat, a gyermekprofil(oka)t és minden közös pillanatot. Kérdés vagy kérés
+esetén írj a fenti e-mail címre.</p>
+
+<h2>7. Gyermekek adatai</h2>
+<p>A MirrorMe fiókja a szülőé. A gyermeknek nincs saját fiókja, az alkalmazás
+nem kér és nem gyűjt adatot közvetlenül a gyermektől; róla kizárólag a szülő
+által megadott keresztnév és korosztály tárolódik.</p>
+
+<footer>MirrorMe · Ez az oldal a zárt béta idejére szóló vázlat — a végleges
+tájékoztató a nyilvános megjelenéskor lép hatályba.</footer>
+</body>
+</html>
